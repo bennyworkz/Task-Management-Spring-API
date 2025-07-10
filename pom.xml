@@ -69,6 +69,19 @@
 			<artifactId>spring-security-test</artifactId>
 			<scope>test</scope>
 		</dependency>
+		<dependency>
+    		<groupId>org.hibernate.orm</groupId>
+    		<artifactId>hibernate-core</artifactId>
+    		<version>6.6.18.Final</version>
+		</dependency>
+
+		<dependency>
+    		<groupId>com.oracle.database.jdbc</groupId>
+    		<artifactId>ojdbc11</artifactId>
+    		<version>23.7.0.25.01</version>
+		</dependency>
+		
+
 	</dependencies>
 
 	<build>
